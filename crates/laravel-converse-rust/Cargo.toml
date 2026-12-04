@@ -1,0 +1,17 @@
+[package]
+name = "laravel-converse-rust"
+description = "Chat bots and web chat answered by AI agents for Laravel for Rust, a community port of Laravel Converse"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+name = "laravel_converse"
+
+[dependencies]
+laravel-rust.workspace = true
+
+[lints]
+workspace = true

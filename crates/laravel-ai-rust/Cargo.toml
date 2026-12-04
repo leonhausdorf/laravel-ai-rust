@@ -1,0 +1,17 @@
+[package]
+name = "laravel-ai-rust"
+description = "Agents, tools, MCP and streaming for Laravel for Rust, a community port of the Laravel AI SDK"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+name = "laravel_ai"
+
+[dependencies]
+laravel-rust.workspace = true
+
+[lints]
+workspace = true
