@@ -10,8 +10,21 @@ repository.workspace = true
 [lib]
 name = "laravel_ai"
 
+[features]
+anthropic = []
+
 [dependencies]
+futures-util.workspace = true
+laravel-ai-rust-macros.workspace = true
 laravel-rust.workspace = true
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+# The tests exercise every driver, so they enable the driver features on the crate itself.
+laravel-ai-rust = { path = ".", features = ["anthropic"] }
 
 [lints]
 workspace = true
