@@ -1,0 +1,19 @@
+[package]
+name = "laravel-ai-rust-macros"
+description = "The `#[agent]` and `#[tool]` attributes of laravel-ai-rust"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2.workspace = true
+quote.workspace = true
+syn.workspace = true
+
+[lints]
+workspace = true
