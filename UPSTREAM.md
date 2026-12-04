@@ -13,7 +13,7 @@ Built on [laravel-rust](https://crates.io/crates/laravel-rust) 0.2.
 
 | Stage | Package | Scope | State |
 | --- | --- | --- | --- |
-| 1 | laravel-ai-rust | Foundation: configuration, Anthropic, agents, prompting, context, tools, streaming (AG-UI, Vercel), usage, prompt caching, fakes, events | Built, not merged |
+| 1 | laravel-ai-rust | Foundation: configuration, Anthropic, agents, prompting, context, tools, streaming (AG-UI, Vercel), usage, prompt caching, fakes, events | Merged |
 | 2 | laravel-ai-rust | Stored conversations, attachments, structured output and tool choice, anonymous agents, tool approvals, MCP tools, deferred tools, middleware, sub-agents, skills, failover, queueing, broadcasting | Planned |
 | 3 | laravel-converse-rust | Core and web chat for `@laravel/converse-vue` | Planned |
 | 4 | laravel-ai-rust | All other providers | Planned |
